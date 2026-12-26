@@ -1,14 +1,15 @@
 # HackerRank Python Practice
 
-Solutions to every challenge I solved on HackerRank in the [Python](https://www.hackerrank.com/domains/python) domain and the [Problem Solving](https://www.hackerrank.com/domains/algorithms) domain (Algorithms + Data Structures), all in Python 3 (PyPy 3 only where a problem genuinely timed out in CPython).
+Solutions to every challenge I solved on HackerRank in the [Python](https://www.hackerrank.com/domains/python) domain, the [Problem Solving](https://www.hackerrank.com/domains/algorithms) domain (Algorithms + Data Structures), and the [SQL](https://www.hackerrank.com/domains/sql) domain, all in Python 3 (PyPy 3 only where a problem genuinely timed out in CPython) or MySQL for the SQL domain.
 
 <p>
   <a href="https://www.hackerrank.com/profile/ibomir600"><img src="https://img.shields.io/badge/HackerRank-Problem_Solving_★★★★★-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
   <a href="https://www.hackerrank.com/profile/ibomir600"><img src="https://img.shields.io/badge/HackerRank-Python_★★★★★-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+  <a href="https://www.hackerrank.com/profile/ibomir600"><img src="https://img.shields.io/badge/HackerRank-SQL_★★★★★-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
   <a href="https://www.hackerrank.com/certificates/1eab04b6a574"><img src="https://img.shields.io/badge/Certificate-Python_(Basic)_Verified-blue?style=for-the-badge" /></a>
 </p>
 
-**542 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
+**600 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
 
 ## Contents
 
@@ -40,7 +41,8 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
 | Data Structures / Disjoint Set | 4/4 | [`data_structures/disjoint_set/`](data_structures/disjoint_set/) |
 | Data Structures / Multiple Choice | 3/3 | [`data_structures/multiple_choice/`](data_structures/multiple_choice/) |
 | Data Structures / Trie | 2/2 | [`data_structures/trie/`](data_structures/trie/) |
-| **Total** | **542/678** | |
+| SQL (Basic/Intermediate/Advanced) | 58/58 | [`sql_domain/`](sql_domain/) |
+| **Total** | **600/736** | |
 
 Each file is named after the HackerRank challenge slug and starts with a `# HackerRank: <Title>` header comment.
 
@@ -299,6 +301,7 @@ These challenges are solved and Accepted on HackerRank, but the automated export
 ## Notes
 
 - All solutions are in Python 3. A small number of challenges that genuinely time out in CPython use PyPy 3 instead (still plain Python syntax) — HackerRank's own submission language is kept as part of the exported file's history, not noted per-file here.
+- `sql_domain/` solutions are all submitted and Accepted as MySQL.
 - `data_structures/multiple_choice/` files are multiple-choice quiz problems — the file records the chosen answer as a comment, since there's no code to submit.
 - This repo reflects practice/badge-track problem solving, not a formal proctored certification. The one formal certificate earned is linked above.
 

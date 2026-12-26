@@ -1,0 +1,12 @@
+-- HackerRank: Weather Observation Station 5
+-- https://www.hackerrank.com/challenges/weather-observation-station-5/problem
+
+SELECT CITY, CHAR_LENGTH(CITY)
+FROM STATION
+ORDER BY CHAR_LENGTH(CITY) ASC, CITY ASC
+LIMIT 1;
+
+SELECT CITY, CHAR_LENGTH(CITY)
+FROM STATION
+ORDER BY CHAR_LENGTH(CITY) DESC, CITY ASC
+LIMIT 1;

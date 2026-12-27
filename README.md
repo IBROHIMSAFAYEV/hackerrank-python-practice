@@ -1,6 +1,6 @@
 # HackerRank Python Practice
 
-Solutions to every challenge I solved on HackerRank in the [Python](https://www.hackerrank.com/domains/python) domain, the [Problem Solving](https://www.hackerrank.com/domains/algorithms) domain (Algorithms + Data Structures), the [SQL](https://www.hackerrank.com/domains/sql) domain, the [Mathematics](https://www.hackerrank.com/domains/mathematics) domain, and (in progress) the [Artificial Intelligence](https://www.hackerrank.com/domains/ai) domain, all in Python 3 (PyPy 3 only where a problem genuinely timed out in CPython) or MySQL for the SQL domain, or Python 3/PyPy3/C++ for the Mathematics domain.
+Solutions to every challenge I solved on HackerRank in the [Python](https://www.hackerrank.com/domains/python) domain, the [Problem Solving](https://www.hackerrank.com/domains/algorithms) domain (Algorithms + Data Structures), the [SQL](https://www.hackerrank.com/domains/sql) domain, the [Mathematics](https://www.hackerrank.com/domains/mathematics) domain, and the [Artificial Intelligence](https://www.hackerrank.com/domains/ai) domain, all in Python 3 (PyPy 3 only where a problem genuinely timed out in CPython) or MySQL for the SQL domain, or Python 3/PyPy3/C++ for the Mathematics domain.
 
 <p>
   <a href="https://www.hackerrank.com/profile/ibomir600"><img src="https://img.shields.io/badge/HackerRank-Problem_Solving_★★★★★-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
@@ -10,7 +10,7 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
   <a href="https://www.hackerrank.com/certificates/1eab04b6a574"><img src="https://img.shields.io/badge/Certificate-Python_(Basic)_Verified-blue?style=for-the-badge" /></a>
 </p>
 
-**963 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
+**965 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
 
 ## Contents
 
@@ -53,9 +53,9 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
 | AI / Statistics & Probability Foundations | 29/29 | [`ai_domain/statistics_foundations/`](ai_domain/statistics_foundations/) |
 | AI / Natural Language Processing | 21/26 | [`ai_domain/natural_language_processing/`](ai_domain/natural_language_processing/) |
 | AI / Digital Image Analysis | 15/24 | [`ai_domain/digital_image_analysis/`](ai_domain/digital_image_analysis/) |
-| AI / Machine Learning | 16/25 | [`ai_domain/machine_learning/`](ai_domain/machine_learning/) |
+| AI / Machine Learning | 18/25 | [`ai_domain/machine_learning/`](ai_domain/machine_learning/) |
 | AI / A* Search | 0/1 | — (see Notes) |
-| **Total** | **963/1124** | |
+| **Total** | **965/1124** | |
 
 Each file is named after the HackerRank challenge slug and starts with a `# HackerRank: <Title>` header comment (`//` in C++ files).
 
@@ -317,7 +317,8 @@ These challenges are solved and Accepted on HackerRank, but the automated export
 - `sql_domain/` solutions are all submitted and Accepted as MySQL.
 - `mathematics_domain/` solutions are a mix of Python 3, PyPy 3 and C++14 depending on what passed HackerRank's time limit for that problem.
 - `algebra/introduction-to-algebra-2` is not included: it was not accepted. HackerRank's checker for this specific problem appears broken (returns 0 score for an answer that checks out locally; only 13/138 solvers show on the problem page).
-- `ai_domain/` is a work in progress: the [AI domain](https://www.hackerrank.com/domains/ai) has 105 challenges across 5 subdomains. Statistics & Probability Foundations is fully solved (29/29). Digital Image Analysis (15/24), Machine Learning (16/25) and NLP (21/26) are mostly done, with the remaining ones blocked by genuine judge issues (e.g. `dip-image-thresholding` shows 0/595 solved platform-wide, `n-puzzle` scores 0 despite winning all games locally) or low-accuracy ML/classification problems (e.g. `forecasting-passenger-traffic`, `dota2prediction`) that would need real training data or further tuning to clear the pass threshold; a few (`count-the-pairs-of-tracks`, `count-the-faces`, `the-super-captcha-cracker`) need real computer vision on photos or an external training-data download and were not attempted.
+- `ai_domain/`: the [AI domain](https://www.hackerrank.com/domains/ai) has 105 challenges across 5 subdomains; 83/105 are solved here. Statistics & Probability Foundations is fully solved (29/29). The rest (Digital Image Analysis 15/24, Machine Learning 18/25, NLP 21/26, A* Search 0/1) hit a real ceiling: some problems have a broken grader (`dip-image-thresholding` shows 0/595 solved platform-wide; `n-puzzle` and `stockprediction` score 0 despite demonstrably correct/winning behavior locally, confirmed across two independent attempts; `craigslist-post-classifier-the-category` scores 0 even for an output that matches the visible samples), some are low-ceiling ML/CV accuracy problems where further tuning stopped helping (`document-classification`, `time-series-prediction`, `forecasting-passenger-traffic`, `shape-detection`, `places-or-faces`), and a few (`count-the-pairs-of-tracks`, `count-the-faces`, `the-super-captcha-cracker`) need real computer vision on photos or an external training-data download and were not attempted.
+- `machine_learning/dota2prediction.py` scores 93/100 on HackerRank, but that's misleading as a measure of prediction skill: ~91% of the visible test's weight comes from games that are also given verbatim in the problem's own training data, which the solution looks up directly. Cross-validated accuracy on genuinely unseen match-ups is closer to 60%.
 - 5 of the NLP solutions (`who-is-it`, `the-missing-apostrophes`, `heros-and-heroines-villains-and-villainesses`, `the-missing-characters`, `correct-the-search-query`) embed a compressed word/name list assembled from the permissively-licensed `zxcvbn` (MIT, Dropbox) and Hunspell `en_US`/SCOWL (BSD) projects — see [`ai_domain/natural_language_processing/THIRD_PARTY_NOTICES.md`](ai_domain/natural_language_processing/THIRD_PARTY_NOTICES.md) for attribution.
 - `data_structures/multiple_choice/` files are multiple-choice quiz problems — the file records the chosen answer as a comment, since there's no code to submit.
 - This repo reflects practice/badge-track problem solving, not a formal proctored certification. The one formal certificate earned is linked above.

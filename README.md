@@ -1,6 +1,6 @@
 # HackerRank Python Practice
 
-Solutions to every challenge I solved on HackerRank in the [Python](https://www.hackerrank.com/domains/python) domain, the [Problem Solving](https://www.hackerrank.com/domains/algorithms) domain (Algorithms + Data Structures), the [SQL](https://www.hackerrank.com/domains/sql) domain, and the [Mathematics](https://www.hackerrank.com/domains/mathematics) domain, all in Python 3 (PyPy 3 only where a problem genuinely timed out in CPython) or MySQL for the SQL domain, or Python 3/PyPy3/C++ for the Mathematics domain.
+Solutions to every challenge I solved on HackerRank in the [Python](https://www.hackerrank.com/domains/python) domain, the [Problem Solving](https://www.hackerrank.com/domains/algorithms) domain (Algorithms + Data Structures), the [SQL](https://www.hackerrank.com/domains/sql) domain, the [Mathematics](https://www.hackerrank.com/domains/mathematics) domain, and (in progress) the [Artificial Intelligence](https://www.hackerrank.com/domains/ai) domain, all in Python 3 (PyPy 3 only where a problem genuinely timed out in CPython) or MySQL for the SQL domain, or Python 3/PyPy3/C++ for the Mathematics domain.
 
 <p>
   <a href="https://www.hackerrank.com/profile/ibomir600"><img src="https://img.shields.io/badge/HackerRank-Problem_Solving_★★★★★-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
@@ -10,7 +10,7 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
   <a href="https://www.hackerrank.com/certificates/1eab04b6a574"><img src="https://img.shields.io/badge/Certificate-Python_(Basic)_Verified-blue?style=for-the-badge" /></a>
 </p>
 
-**882 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
+**940 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
 
 ## Contents
 
@@ -50,7 +50,10 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
 | Mathematics / Geometry | 30/30 | [`mathematics_domain/geometry/`](mathematics_domain/geometry/) |
 | Mathematics / Probability | 28/28 | [`mathematics_domain/probability/`](mathematics_domain/probability/) |
 | Mathematics / Linear Algebra Foundations | 17/17 | [`mathematics_domain/linear_algebra_foundations/`](mathematics_domain/linear_algebra_foundations/) |
-| **Total** | **882/1019** | |
+| AI / Statistics & Probability Foundations | 29/29 | [`ai_domain/statistics_foundations/`](ai_domain/statistics_foundations/) |
+| AI / Natural Language Processing | 16/26 (in progress) | [`ai_domain/natural_language_processing/`](ai_domain/natural_language_processing/) |
+| AI / Digital Image Analysis | 13/24 (in progress) | [`ai_domain/digital_image_analysis/`](ai_domain/digital_image_analysis/) |
+| **Total** | **940/1098** | |
 
 Each file is named after the HackerRank challenge slug and starts with a `# HackerRank: <Title>` header comment (`//` in C++ files).
 
@@ -312,6 +315,7 @@ These challenges are solved and Accepted on HackerRank, but the automated export
 - `sql_domain/` solutions are all submitted and Accepted as MySQL.
 - `mathematics_domain/` solutions are a mix of Python 3, PyPy 3 and C++14 depending on what passed HackerRank's time limit for that problem.
 - `algebra/introduction-to-algebra-2` is not included: it was not accepted. HackerRank's checker for this specific problem appears broken (returns 0 score for an answer that checks out locally; only 13/138 solvers show on the problem page).
+- `ai_domain/` is a work in progress: the [AI domain](https://www.hackerrank.com/domains/ai) has 105 challenges across 5 subdomains (A* Search, Machine Learning, Natural Language Processing, Digital Image Analysis, Statistics & Probability Foundations). Statistics & Probability Foundations is fully solved (29/29); NLP and Digital Image Analysis are partially solved and still being worked through; A* Search and Machine Learning are not started yet in this repo. This section will be updated as more of the domain is solved.
 - `data_structures/multiple_choice/` files are multiple-choice quiz problems — the file records the chosen answer as a comment, since there's no code to submit.
 - This repo reflects practice/badge-track problem solving, not a formal proctored certification. The one formal certificate earned is linked above.
 

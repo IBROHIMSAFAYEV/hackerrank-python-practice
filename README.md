@@ -10,7 +10,7 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
   <a href="https://www.hackerrank.com/certificates/1eab04b6a574"><img src="https://img.shields.io/badge/Certificate-Python_(Basic)_Verified-blue?style=for-the-badge" /></a>
 </p>
 
-**856 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
+**857 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
 
 ## Contents
 
@@ -43,14 +43,14 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
 | Data Structures / Multiple Choice | 3/3 | [`data_structures/multiple_choice/`](data_structures/multiple_choice/) |
 | Data Structures / Trie | 2/2 | [`data_structures/trie/`](data_structures/trie/) |
 | SQL (Basic/Intermediate/Advanced) | 58/58 | [`sql_domain/`](sql_domain/) |
-| Mathematics / Fundamentals | 31/32 | [`mathematics_domain/fundamentals/`](mathematics_domain/fundamentals/) |
+| Mathematics / Fundamentals | 32/32 | [`mathematics_domain/fundamentals/`](mathematics_domain/fundamentals/) |
 | Mathematics / Number Theory | 51/76 | [`mathematics_domain/number_theory/`](mathematics_domain/number_theory/) |
 | Mathematics / Combinatorics | 57/57 | [`mathematics_domain/combinatorics/`](mathematics_domain/combinatorics/) |
 | Mathematics / Algebra | 42/43 | [`mathematics_domain/algebra/`](mathematics_domain/algebra/) |
 | Mathematics / Geometry | 30/30 | [`mathematics_domain/geometry/`](mathematics_domain/geometry/) |
 | Mathematics / Probability | 28/28 | [`mathematics_domain/probability/`](mathematics_domain/probability/) |
 | Mathematics / Linear Algebra Foundations | 17/17 | [`mathematics_domain/linear_algebra_foundations/`](mathematics_domain/linear_algebra_foundations/) |
-| **Total** | **856/1019** | |
+| **Total** | **857/1019** | |
 
 Each file is named after the HackerRank challenge slug and starts with a `# HackerRank: <Title>` header comment (`//` in C++ files).
 

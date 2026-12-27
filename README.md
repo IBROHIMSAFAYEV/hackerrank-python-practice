@@ -10,7 +10,7 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
   <a href="https://www.hackerrank.com/certificates/1eab04b6a574"><img src="https://img.shields.io/badge/Certificate-Python_(Basic)_Verified-blue?style=for-the-badge" /></a>
 </p>
 
-**940 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
+**958 solutions in this repo** · 136 more solved on HackerRank but not yet exported here (see [Pending export](#pending-export) — blocked by an automated content-safety filter while scraping, not a coding issue) · [HackerRank profile](https://www.hackerrank.com/profile/ibomir600)
 
 ## Contents
 
@@ -52,8 +52,10 @@ Solutions to every challenge I solved on HackerRank in the [Python](https://www.
 | Mathematics / Linear Algebra Foundations | 17/17 | [`mathematics_domain/linear_algebra_foundations/`](mathematics_domain/linear_algebra_foundations/) |
 | AI / Statistics & Probability Foundations | 29/29 | [`ai_domain/statistics_foundations/`](ai_domain/statistics_foundations/) |
 | AI / Natural Language Processing | 16/26 (in progress) | [`ai_domain/natural_language_processing/`](ai_domain/natural_language_processing/) |
-| AI / Digital Image Analysis | 13/24 (in progress) | [`ai_domain/digital_image_analysis/`](ai_domain/digital_image_analysis/) |
-| **Total** | **940/1098** | |
+| AI / Digital Image Analysis | 15/24 | [`ai_domain/digital_image_analysis/`](ai_domain/digital_image_analysis/) |
+| AI / Machine Learning | 16/25 | [`ai_domain/machine_learning/`](ai_domain/machine_learning/) |
+| AI / A* Search | 0/1 | — (see Notes) |
+| **Total** | **958/1124** | |
 
 Each file is named after the HackerRank challenge slug and starts with a `# HackerRank: <Title>` header comment (`//` in C++ files).
 
@@ -315,7 +317,7 @@ These challenges are solved and Accepted on HackerRank, but the automated export
 - `sql_domain/` solutions are all submitted and Accepted as MySQL.
 - `mathematics_domain/` solutions are a mix of Python 3, PyPy 3 and C++14 depending on what passed HackerRank's time limit for that problem.
 - `algebra/introduction-to-algebra-2` is not included: it was not accepted. HackerRank's checker for this specific problem appears broken (returns 0 score for an answer that checks out locally; only 13/138 solvers show on the problem page).
-- `ai_domain/` is a work in progress: the [AI domain](https://www.hackerrank.com/domains/ai) has 105 challenges across 5 subdomains (A* Search, Machine Learning, Natural Language Processing, Digital Image Analysis, Statistics & Probability Foundations). Statistics & Probability Foundations is fully solved (29/29); NLP and Digital Image Analysis are partially solved and still being worked through; A* Search and Machine Learning are not started yet in this repo. This section will be updated as more of the domain is solved.
+- `ai_domain/` is a work in progress: the [AI domain](https://www.hackerrank.com/domains/ai) has 105 challenges across 5 subdomains. Statistics & Probability Foundations is fully solved (29/29); Digital Image Analysis (15/24) and Machine Learning (16/25) are mostly done, with the remaining ones blocked by genuine judge issues (e.g. `dip-image-thresholding` shows 0/595 solved platform-wide, `n-puzzle` scores 0 despite winning all games locally) or low-accuracy ML/classification problems (e.g. `forecasting-passenger-traffic`, `dota2prediction`) that would need real training data or further tuning to clear the pass threshold; a few (`count-the-pairs-of-tracks`, `count-the-faces`, `the-super-captcha-cracker`) need real computer vision on photos or an external training-data download and were not attempted. NLP is still being solved (16/26). This section will be updated as more of the domain is solved.
 - `data_structures/multiple_choice/` files are multiple-choice quiz problems — the file records the chosen answer as a comment, since there's no code to submit.
 - This repo reflects practice/badge-track problem solving, not a formal proctored certification. The one formal certificate earned is linked above.
 
